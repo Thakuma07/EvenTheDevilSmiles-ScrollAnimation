@@ -44,7 +44,7 @@ for (let i = 0; i < totalLayerCount; i++) {
         itemEl.style.top = `${itemY}px`;
 
         const imageEl = document.createElement("img");
-        imageEl.src = `img${imageNumber}.jpg`;
+        imageEl.src = `assets/img${imageNumber}.jpg`;
         imageEl.alt = `Image ${imageNumber}`;
         itemEl.appendChild(imageEl);
 
