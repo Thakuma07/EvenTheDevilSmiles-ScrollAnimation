@@ -1,55 +1,65 @@
-# Even the Devil Smiles - 3D Scroll Tunnel
+# 👹 Even the Devil Smiles — 3D Scroll Tunnel
 
-A minimalist, high-impact 3D scroll tunnel animation project built with standard web technologies and modernization using **Vite**.
+![Website Preview](./public/Website-Preview-Image.png)
+
+A minimalist, high-impact 3D scroll gallery built with standard web technologies and modernized using **Vite** and **GSAP**.
 
 ## ✨ Features
-- **3D Perspective**: Immersive tunnel effect using CSS 3D transforms.
-- **Scroll-Bound Animation**: Dynamics triggered by user interaction.
-- **Modern Development**: Powered by Vite for fast development and bundling.
+- **3D Perspective**: Immersive tunnel effects using modern CSS 3D transforms.
+- **GSAP Animation**: Smooth, performant scroll-bound animations powered by GSAP.
+- **Modern Workflow**: Lightning-fast development and optimized bundles with Vite.
+- **Dynamic Layout**: Interactive staggered image distribution.
+
+## 🎨 Inspiration
+This project is inspired by the stunning visual storytelling and immersive 3D tunnel effects of **[Even the devil Smiles](https://www.e-t-d-s.com/)**.
+
+---
 
 ## 🚀 Getting Started
 
 ### Prerequisites
 - [Node.js](https://nodejs.org/) (Version 18+ recommended)
-- npm (comes with Node.js)
+- npm (installed with Node.js)
 
 ### Installation
 1. Clone or download the repository.
-2. Open the terminal in the project directory.
+2. Open your terminal in the project directory.
 3. Install dependencies:
    ```bash
    npm install
    ```
 
 ### Development
-Start the local development server:
+Launch the development server:
 ```bash
 npm run dev
 ```
-The application will be available at `http://localhost:3000`.
+By default, the application will be available at `http://localhost:3000`.
 
-### Building for Production
-Create an optimized production build:
+### Production Build
+Create an optimized production bundle:
 ```bash
 npm run build
 ```
 The output will be generated in the `dist` directory.
 
-### Preview Production Build
-Preview the built application locally:
-```bash
-npm run preview
-```
+---
 
-## 🛠️ Project Structure
+## 🛠️ Tech Stack & Structure
+- **Vite**: Frontend Tooling
+- **GSAP**: Animation Engine
+- **HTML5/CSS3**: 3D Layout & Styling
+
+### Project Files
 - `index.html`: Entry point.
-- `script.js`: Core animation logic.
-- `styles.css`: Visual styling and 3D layout.
-- `assets/`: Image and media resources.
-- `fonts/`: Custom typography.
+- `script.js`: Core animation logic and image generation.
+- `styles.css`: Visual styling and 3D environment configuration.
+- `public/assets/`: Static image resources (img1.jpg - img12.jpg).
+- `fonts/`: Custom typography assets.
 
 ## 📜 License
 This project is licensed under the ISC License.
 
 ---
-Created with ❤️ by thakuma.dev
+Created with ❤️ by **thakuma.dev**
+
